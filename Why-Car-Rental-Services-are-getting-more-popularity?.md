@@ -6,7 +6,8 @@ The reasons for renting a car can vary from business trips to weekend trips to a
 
 Using the car hire service in daily life now is very common. But amongst all the services hiring car for travelling purpose is the most popular one. The reasons are as follows,
 
-* Luxury and comfort: it is quite evident that when you are going for a holiday then you will prefer to have more luxury and comfort for you and your family members alike. Thus with the help of the Car Rental Services, you can getnot only the highest degree of comfort and luxury along with that you can travel and discover the place according to your own pace and time as well.
+
+* **Luxury and comfor**t: it is quite evident that when you are going for a holiday then you will prefer to have more luxury and comfort for you and your family members alike. Thus with the help of the [car rental services](https://www.aonetrips.com), you can getnot only the highest degree of comfort and luxury along with that you can travel and discover the place according to your own pace and time as well.
 * **Mileage and cost saving**: when you are hiring a car then you don’t have to use your own car for the occasion, so your car can be saved from the possible wear and tear and you can also save a good amount on washing, servicing and oiling etc.
 * Cheaper option: when going to any weekend place with the car rather than flight then you can travel according to your own convenience and also it can help you to save money as well.
 * **Jeep & SUV options:** if you want to go anywhere where your car cannot reach then you can hire a jeep or SUV and roam around the place without any problem.
