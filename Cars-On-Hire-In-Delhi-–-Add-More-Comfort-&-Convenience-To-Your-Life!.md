@@ -1,6 +1,6 @@
 Car rental services are not a new concept as people in many countries are enjoying convenience and flexibility of them for a long time. Though in India, it is not that popular as in other countries, yet in metro cities, the services have got resumed as many commuters have started showing interested in adopting them at a large scale. As a result, cars on hire in Delhi service has got a boost among Indian travellers who do want to drive a rented car on their own and hate being driven by someone else. 
 
-Delhi being a metro city has a great scope for [car on hire in Delhi services](https://www.aonetrips.com/) as it is a place that accommodates people coming from various states and cities of the country. So, all those who do not own a car, but are a proud drivers would love to choose cars on hire to pursue their driving passion. 
+Delhi being a metro city has a great scope for [car on hire in Delhi services](https://www.aonetrips.com/book-taxi/about/delhi) as it is a place that accommodates people coming from various states and cities of the country. So, all those who do not own a car, but are a proud drivers would love to choose cars on hire to pursue their driving passion. 
 
 **Cars On Hire In Delhi – Choose A Car Of Your Choice**
 
